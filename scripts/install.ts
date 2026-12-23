@@ -95,7 +95,8 @@ if (import.meta.main) {
     ? readFileSync(settingsPath, "utf8")
     : "{}";
   const home = join(homedir(), ".bun/bin/bun");
-  const bun = existsSync(home) ? home : (Bun.which("bun") ?? "bun");
+  // Never the path of one version: it would break when Bun is updated.
+  const bun = existsSync(home) ? home : "bun";
   const current = JSON.parse(before) as Settings;
   const merged = mergeSettings(current, bun, repo);
   if (!Bun.deepEquals(current, merged)) {

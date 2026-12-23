@@ -105,6 +105,8 @@ bun run board setup --write
 bun run board check
 ```
 
+To use my global rules too, import them in your `~/.claude/CLAUDE.md`. The setup prints the line to add.
+
 Two things stay out of the repository, in `~/.config/workflow/`: that config, and `private-words.txt`, a list of words that must never become public. Each line is a regular expression. A public list of private words would defeat its purpose.
 
 The setup also turns off the AI credit line that Claude Code adds to commits and pull requests. Remove `attribution` from `~/.claude/settings.json` if you want it back.
