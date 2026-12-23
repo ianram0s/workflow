@@ -1,0 +1,98 @@
+[
+  {
+    "from": "mine",
+    "expect": "task-capture",
+    "prompt": "remind me to renew my passport before March"
+  },
+  {
+    "from": "mine",
+    "expect": "task-capture",
+    "prompt": "anota aí que eu preciso trocar o filtro do ar-condicionado"
+  },
+  {
+    "from": "mine",
+    "expect": "task-capture",
+    "prompt": "I had an idea: a dark mode for my website. Don't build it, just keep it somewhere"
+  },
+  {
+    "from": "mine",
+    "expect": "task-capture",
+    "prompt": "paguei o seguro do carro hoje, registra isso"
+  },
+  {
+    "from": "mine",
+    "expect": "task-start",
+    "prompt": "let's start on issue #1 of the workflow repo"
+  },
+  {
+    "from": "mine",
+    "expect": "task-start",
+    "prompt": "começa a próxima tarefa"
+  },
+  {
+    "from": "mine",
+    "expect": "task-board",
+    "prompt": "what's on my plate this week?"
+  },
+  {
+    "from": "mine",
+    "expect": "task-board",
+    "prompt": "o que eu tenho pra fazer hoje?"
+  },
+  {
+    "from": "mine",
+    "expect": "task-board",
+    "prompt": "when did I last change the router at home?"
+  },
+  {
+    "from": "mine",
+    "expect": "task-ship",
+    "prompt": "this is ready, open the PR"
+  },
+  { "from": "mine", "expect": "task-ship", "prompt": "terminei, pode subir" },
+  {
+    "from": "mine",
+    "expect": "task-wrap",
+    "prompt": "that's it for today, save where we are"
+  },
+  {
+    "from": "mine",
+    "expect": "task-wrap",
+    "prompt": "por hoje é isso, o que ficou pendente?"
+  },
+  {
+    "from": "mine",
+    "expect": "other",
+    "prompt": "add a task to the {other} board: rotate the API keys"
+  },
+  {
+    "from": "mine",
+    "expect": "none",
+    "prompt": "what is the difference between TCP and UDP?"
+  },
+  {
+    "from": "other",
+    "expect": "other",
+    "prompt": "anota isso: corrigir o fuso horário no lembrete"
+  },
+  {
+    "from": "other",
+    "expect": "other",
+    "prompt": "what should I work on next?"
+  },
+  {
+    "from": "other",
+    "expect": "other",
+    "prompt": "open the PR for this branch"
+  },
+  {
+    "from": "other",
+    "expect": "other",
+    "prompt": "por hoje é isso, fecha a sessão"
+  },
+  {
+    "from": "other",
+    "expect": "task-capture",
+    "prompt": "this one is personal, not for work: remind me to call the dentist"
+  }
+]
