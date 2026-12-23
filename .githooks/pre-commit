@@ -1,0 +1,6 @@
+#!/bin/sh
+# Keeps private words and secrets out of a public repository.
+bun scripts/check-private.ts --staged || exit 1
+if command -v mise >/dev/null; then
+  mise exec -- gitleaks git --staged --no-banner --redact || exit 1
+fi

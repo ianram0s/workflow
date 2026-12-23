@@ -1,0 +1,18 @@
+{
+  "title": "Personal",
+  "project": "your-login/1",
+  "inbox": "your-login/backlog",
+  "areas": [
+    { "name": "Infra", "about": "Servers and deploys", "repos": ["infra"] },
+    { "name": "Sites", "about": "My websites", "repos": ["my-site"] },
+    { "name": "Life", "about": "Errands, home, health, documents" }
+  ],
+  "others": [
+    {
+      "name": "Acme",
+      "owner": "acme",
+      "folders": ["~/projects/acme"],
+      "skills": ["work-*"]
+    }
+  ]
+}
